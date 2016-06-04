@@ -8,7 +8,7 @@ Voice input is done through Pocketsphinx. Each activity will have a unique gramm
 ### Voice Output
 Voice Output is done through flite.
 ### Graphical Output
-Graphical output will be done through
+Graphical output will be done through XLIB
 ### Personality
 To do.
 Future versions will be "happier" when you say please... Yes, this is wimsical.
